@@ -1,0 +1,4 @@
+largest relative width (U-L)/L at the twelve orders: 4.152e-07
+thresholds.csv or near_one.csv missing: run the full script to check the reference zeros
+Example 7.2: c_+ = 0.0938956852265  1/c_+ = 10.650116643674824 > 10.650
+certificate arithmetic checks passed; numerical root containment was not checked (run the full script first)

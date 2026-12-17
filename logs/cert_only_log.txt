@@ -1,0 +1,7 @@
+Example 7.2 certificate (alpha = 1001/1000, n = 12, 400-bit ball arithmetic)
+Proved on [0,1]: c_+ R_12(x) - R_13(x) >= 0, i.e. varpi_13 <= c_+ varpi_12 on (0,1),
+with the exact decimal c_+ = 0.0938956852265 (99 accepted cells, status proved).
+Exact check c_+ * 10.650 < 1: True (c_+ * 10.650 = 0.999989047662).
+Hence z_1.001 >= 1/c_+ >= 10.650116643674824 > 10.650 > 10 = K*.
+
+certificates written; total time 11 s

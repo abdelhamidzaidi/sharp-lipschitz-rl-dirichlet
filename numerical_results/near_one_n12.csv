@@ -1,0 +1,2 @@
+alpha,alpha_exact,n,precision_bits,remainder_order_K,c_lower,c_upper,z_lower_15_digits_down,z_upper_15_digits_up,z_lower_rounded_down,z_upper_rounded_up,relative_width_unrounded,cells_upper,cells_lower,min_cell_lower_bound_upper_side_rounded_down,min_cell_lower_bound_lower_side_rounded_down,first_cell_right_end,candidate_adjustments,seconds_approx,verification_status
+1.001,1001/1000,12,400,12,0.0832457353619,0.0938956852265,10.650116643674824,12.012627381482429,10.650,12.013,1.279e-01,99,92,7.7550e-22,1.0899e-18,1e-12,1,0.38,proved

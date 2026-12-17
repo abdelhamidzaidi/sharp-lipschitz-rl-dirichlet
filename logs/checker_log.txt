@@ -1,0 +1,4 @@
+largest relative width (U-L)/L at the twelve orders: 4.152e-07
+all 18 numerical reference zeros lie in their certified enclosures
+Example 7.2: c_+ = 0.0938956852265  1/c_+ = 10.650116643674824 > 10.650
+all certificate and numerical root checks passed

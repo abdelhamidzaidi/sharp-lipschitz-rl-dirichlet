@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code and numerical results for: Sharp Lipschitz Thresholds for Riemann-Liouville Dirichlet Problems"
+authors:
+  - family-names: "Zaidi"
+    given-names: "Abdelhamid Taieb"
+    orcid: "https://orcid.org/0000-0003-1305-4959"
+    affiliation: "Department of Mathematics, College of Science, Qassim University"
+    email: "a.zaidi@qu.edu.sa"
+license: MIT
+repository-code: "https://github.com/abdelhamidzaidi/sharp-lipschitz-rl-dirichlet"
+url: "https://github.com/abdelhamidzaidi/sharp-lipschitz-rl-dirichlet"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - Riemann-Liouville derivative
+  - Dirichlet boundary value problem
+  - Lipschitz threshold
+  - Mittag-Leffler function
+  - interval arithmetic
+preferred-citation:
+  type: article
+  title: "Sharp Lipschitz Thresholds for Riemann-Liouville Dirichlet Problems: A Mixed-Norm Correction, Analytical Comparisons and an Exact Contraction Metric"
+  authors:
+    - family-names: "Zaidi"
+      given-names: "Abdelhamid Taieb"
+      orcid: "https://orcid.org/0000-0003-1305-4959"
+  journal: "Mathematics"
+  year: 2026
+  status: submitted
