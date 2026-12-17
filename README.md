@@ -1,5 +1,7 @@
 # Sharp Lipschitz thresholds for Riemann–Liouville Dirichlet problems
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25330656.svg)](https://doi.org/10.5281/zenodo.25330656)
+
 This repository contains the code and the numerical results for the article
 
 > A. T. Zaidi, *Sharp Lipschitz Thresholds for Riemann–Liouville Dirichlet Problems: A Mixed-Norm Correction, Analytical Comparisons and an Exact Contraction Metric*, submitted to *Mathematics* (MDPI), 2026.
@@ -81,7 +83,7 @@ Special functions are evaluated with mpmath at 45 decimal digits. The certified 
 
 ## Citation
 
-If you use this code, please cite the article above; `CITATION.cff` gives the metadata. The code itself can be referred to by its repository address, https://github.com/abdelhamidzaidi/sharp-lipschitz-rl-dirichlet. The DOI will be added once the article is published.
+If you use this code, please cite the article above; `CITATION.cff` gives the metadata. The article DOI will be added once it is published. The version that accompanies the submitted manuscript (release v1.0.1) is archived on Zenodo at https://doi.org/10.5281/zenodo.25331235; the concept DOI https://doi.org/10.5281/zenodo.25330656 always resolves to the latest version.
 
 ## Licence
 

@@ -8,9 +8,17 @@ authors:
     affiliation: "Department of Mathematics, College of Science, Qassim University"
     email: "a.zaidi@qu.edu.sa"
 license: MIT
+doi: "10.5281/zenodo.25330656"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25330656"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25331235"
+    description: "Version 1.0.1 (submitted manuscript)"
 repository-code: "https://github.com/abdelhamidzaidi/sharp-lipschitz-rl-dirichlet"
 url: "https://github.com/abdelhamidzaidi/sharp-lipschitz-rl-dirichlet"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-17"
 keywords:
   - Riemann-Liouville derivative
