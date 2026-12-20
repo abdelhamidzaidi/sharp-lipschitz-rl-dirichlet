@@ -4,7 +4,7 @@
 
 This repository contains the code and the numerical results for the article
 
-> A. T. Zaidi, *Sharp Lipschitz Thresholds for Riemann–Liouville Dirichlet Problems: A Mixed-Norm Correction, Analytical Comparisons and an Exact Contraction Metric*, submitted to *Mathematics* (MDPI), 2026.
+> A. T. Zaidi, *Sharp Lipschitz Thresholds for Riemann–Liouville Dirichlet Problems: A Mixed-Norm Correction, Analytical Comparisons and an Exact Contraction Metric*, submitted for publication, 2026.
 
 The article studies uniform existence and uniqueness for the two-point problem
 
