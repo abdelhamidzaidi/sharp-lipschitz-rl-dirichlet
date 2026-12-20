@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "Code and numerical results for: Sharp Lipschitz Thresholds for Riemann-Liouville Dirichlet Problems"
+title: "Code and numerical results for: Sharp Lipschitz thresholds and an exact contraction metric for Riemann-Liouville Dirichlet problems"
 authors:
   - family-names: "Zaidi"
     given-names: "Abdelhamid Taieb"
@@ -13,12 +13,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25330656"
     description: "Concept DOI (all versions)"
-  - type: doi
-    value: "10.5281/zenodo.25331235"
-    description: "Version 1.0.1 (submitted manuscript)"
 repository-code: "https://github.com/abdelhamidzaidi/sharp-lipschitz-rl-dirichlet"
 url: "https://github.com/abdelhamidzaidi/sharp-lipschitz-rl-dirichlet"
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-17"
 keywords:
   - Riemann-Liouville derivative
@@ -28,7 +25,7 @@ keywords:
   - interval arithmetic
 preferred-citation:
   type: article
-  title: "Sharp Lipschitz Thresholds for Riemann-Liouville Dirichlet Problems: A Mixed-Norm Correction, Analytical Comparisons and an Exact Contraction Metric"
+  title: "Sharp Lipschitz thresholds and an exact contraction metric for Riemann-Liouville Dirichlet problems"
   authors:
     - family-names: "Zaidi"
       given-names: "Abdelhamid Taieb"
